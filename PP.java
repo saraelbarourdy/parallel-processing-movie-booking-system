@@ -11,6 +11,6 @@ package com.mycompany.pp;
 public class PP {
 
     public static void main(String[] args) {
-        mainPage.display();
+        mainPage.appear();
     }
 }
